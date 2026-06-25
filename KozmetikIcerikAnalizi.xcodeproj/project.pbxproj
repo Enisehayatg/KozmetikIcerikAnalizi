@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		60FA841F2FBBB1BE0045CCF2 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 60FA841E2FBBB1BE0045CCF2 /* FirebaseAuth */; };
+		60FA84212FBBB1BE0045CCF2 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 60FA84202FBBB1BE0045CCF2 /* FirebaseCore */; };
+		60FA84232FBBB1BE0045CCF2 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 60FA84222FBBB1BE0045CCF2 /* FirebaseFirestore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		60FA84092FBBACD30045CCF2 /* KozmetikIcerikAnalizi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KozmetikIcerikAnalizi.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +29,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				60FA84212FBBB1BE0045CCF2 /* FirebaseCore in Frameworks */,
+				60FA841F2FBBB1BE0045CCF2 /* FirebaseAuth in Frameworks */,
+				60FA84232FBBB1BE0045CCF2 /* FirebaseFirestore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +74,9 @@
 			);
 			name = KozmetikIcerikAnalizi;
 			packageProductDependencies = (
+				60FA841E2FBBB1BE0045CCF2 /* FirebaseAuth */,
+				60FA84202FBBB1BE0045CCF2 /* FirebaseCore */,
+				60FA84222FBBB1BE0045CCF2 /* FirebaseFirestore */,
 			);
 			productName = KozmetikIcerikAnalizi;
 			productReference = 60FA84092FBBACD30045CCF2 /* KozmetikIcerikAnalizi.app */;
@@ -94,6 +106,9 @@
 			);
 			mainGroup = 60FA84002FBBACD30045CCF2;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				60FA841D2FBBB1BE0045CCF2 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 60FA840A2FBBACD30045CCF2 /* Products */;
 			projectDirPath = "";
@@ -246,10 +261,14 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = XHKV6F2K8M;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSAppTransportSecurity = "<dict><key>NSAllowsArbitraryLoads</key><true/></dict>";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Kozmetik içeriklerini analiz etmek için kameraya ihtiyacımız var.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Kozmetik içeriklerini analiz etmek için galeriye ihtiyacımız var.";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -260,7 +279,7 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 15.6;
@@ -288,10 +307,13 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = XHKV6F2K8M;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Kozmetik içeriklerini analiz etmek için kameraya ihtiyacımız var.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Kozmetik içeriklerini analiz etmek için galeriye ihtiyacımız var.";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -302,7 +324,7 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 15.6;
@@ -345,6 +367,35 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		60FA841D2FBBB1BE0045CCF2 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.13.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		60FA841E2FBBB1BE0045CCF2 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 60FA841D2FBBB1BE0045CCF2 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		60FA84202FBBB1BE0045CCF2 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 60FA841D2FBBB1BE0045CCF2 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		60FA84222FBBB1BE0045CCF2 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 60FA841D2FBBB1BE0045CCF2 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 60FA84012FBBACD30045CCF2 /* Project object */;
 }
